@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mani 272 YT</title>
+  <meta name="description" content="Connect with me across platforms">
+  <meta name="theme-color" content="#0b0f14">
+  <meta property="og:title" content="Mani 272 YT">
+  <meta property="og:description" content="Connect with me">
+  <meta property="og:type" content="website">
+  <style>
+    :root {color-scheme: dark;}
+    * {box-sizing: border-box}
+    html, body {height: 100%}
+    body {
+      margin: 0;
+      background: #0b0f14;
+      color: #e6e9ef;
+      font-family: Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .card {
+      width: 100%;
+      max-width: 680px;
+      padding: 32px 24px;
+    }
+    .header {text-align: center; margin-bottom: 24px}
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 12px;
+      box-shadow: 0 0 0 4px #1f2530, 0 0 24px rgba(255,0,80,0.55), 0 0 64px rgba(255,0,80,0.35);
+    }
+    .header h1 {
+      margin: 0;
+      font-size: clamp(36px, 7vw, 64px);
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      background: linear-gradient(90deg,#7c3aed 0%, #22d3ee 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 2px 18px rgba(124,58,237,.35), 0 2px 22px rgba(34,211,238,.2);
+    }
+    .tagline {
+      margin: 8px 0 0 0;
+      font-size: clamp(16px, 3vw, 20px);
+      font-weight: 600;
+      color: #c0c6d6;
+      text-shadow: 0 1px 14px rgba(255,255,255,.08);
+    }
+    
+    
+    .links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+      align-items: center;
+    }
+    .btn {
+      --surface: rgba(18,22,28,.55);
+      --border: #1f2530;
+      --text: #e6e9ef;
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      text-decoration: none;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      width: 56px;
+      height: 56px;
+      padding: 0;
+      border-radius: 50%;
+      transition: transform .12s ease, border-color .12s ease, box-shadow .12s ease, filter .12s ease;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+    .btn .icon {display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px}
+    .btn .icon svg {width: 28px; height: 28px}
+    .btn .icon img {width: 28px; height: 28px; object-fit: contain; filter: brightness(1.2)}
+    .btn .label {display: none}
+    .btn:hover {transform: translateY(-2px)}
+    .btn:focus-visible {outline: 3px solid var(--accent); outline-offset: 3px}
+    .instagram {--accent: #e1306c}
+    .youtube {--accent: #ff0000}
+    .discord {--accent: #5865F2}
+    .tiktok {--accent: #69C9D0}
+    .facebook {--accent: #1877F2}
+    .contact {--accent: #25D366}
+    .website {--accent: #ffffff}
+    .btn:hover {border-color: var(--accent); box-shadow: 0 0 0 1px rgba(255,255,255,0.05), 0 0 18px rgba(124,58,237,.35)}
+    .btn:hover .icon img {filter: brightness(1.35)}
+    @media (prefers-reduced-motion: reduce) {
+      .btn {transition: none}
+      .btn:hover {transform: none}
+    }
+    .copied {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: #1e2a35;
+      color: #c9d1e3;
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 10px;
+      border: 1px solid #2a3442;
+    }
+    .bg-video {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      z-index: -1;
+      filter: brightness(0.25) saturate(1.1);
+      pointer-events: none;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bg-video { display: none }
+    }
+    
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <video id="bgVideo" class="bg-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+    <source id="bgSource" src="./BRUXO PSYCHO.mp4" type="video/mp4">
+  </video>
+  
+  <div class="card" role="main">
+    <header class="header">
+      <img class="avatar" src="https://files.catbox.moe/u3079a.png" alt="Mani 272 YT">
+      <h1>Mani 272 YT</h1>
+      <p class="tagline">Indian Trusted panel seller</p>
+      
+      
+    </header>
+    <ul class="links" aria-label="Social links">
+      <li>
+        <a class="btn website" href="https://mani272-chi.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Website">
+          <span class="icon"><img src="https://cdn.simpleicons.org/vercel/ffffff" alt="Website"></span>
+          <span class="label">Website</span>
+        </a>
+      </li>
+      <li>
+        <a class="btn instagram" href="https://www.instagram.com/_mani_272_" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram profile">
+          <span class="icon"><img src="https://cdn.simpleicons.org/instagram/ffffff" alt="Instagram"></span>
+          <span class="label">Instagram</span>
+        </a>
+      </li>
+      <li>
+        <a class="btn youtube" href="https://youtube.com/@PCx272" target="_blank" rel="noopener noreferrer" aria-label="Open YouTube channel">
+          <span class="icon"><img src="https://cdn.simpleicons.org/youtube/ffffff" alt="YouTube"></span>
+          <span class="label">YouTube</span>
+        </a>
+      </li>
+      <li>
+        <a class="btn discord" href="https://discord.gg/3arWyYM3yW" target="_blank" rel="noopener noreferrer" aria-label="Open Discord invite">
+          <span class="icon"><img src="https://cdn.simpleicons.org/discord/ffffff" alt="Discord"></span>
+          <span class="label">Discord</span>
+        </a>
+      </li>
+      <li>
+        <a class="btn Free Emote Hack" href="https://files.catbox.moe/b22opk.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open TikTok profile">
+          <span class="icon"><img src="https://cdn.simpleicons.org/tiktok/ffffff" alt="Free Emote Hack"></span>
+          <span class="label">Free Emote Hack</span>
+        </a>
+      </li>
+      <li>
+        <a class="btn facebook" href="https://files.catbox.moe/b22opk.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open Facebook profile">
+          <span class="icon"><img src="https://cdn.simpleicons.org/facebook/ffffff" alt="Facebook"></span>
+          <span class="label">Facebook</span>
+        </a>
+      </li>
+      <li>
+        <a class="btn contact" href="https://files.catbox.moe/b22opk.jpg" aria-label="Email me">
+          <span class="icon"><img src="https://cdn.simpleicons.org/whatsapp/ffffff" alt="WhatsApp"></span>
+          <span class="label">Email Me</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <script>
+    const emailBtn = document.querySelector('.btn.contact');
+    if (emailBtn) {
+      emailBtn.addEventListener('click', function(e) {
+        const href = emailBtn.getAttribute('href') || '';
+        if (href.startsWith('mailto:') && navigator.clipboard) {
+          const address = href.replace('mailto:', '');
+          navigator.clipboard.writeText(address).then(function() {
+            const tag = document.createElement('span');
+            tag.className = 'copied';
+            tag.textContent = 'Copied';
+            emailBtn.appendChild(tag);
+            setTimeout(function(){ tag.remove(); }, 1200);
+          });
+        }
+      });
+    }
+    
+    const bgVideo = document.getElementById('bgVideo');
+    const bgSource = document.getElementById('bgSource');
+    function setBgVideo(url){
+      if (!bgVideo || !bgSource || !url) return;
+      bgSource.src = url;
+      bgVideo.load();
+      bgVideo.play().catch(function(){});
+    }
+    (function(){
+      const params = new URLSearchParams(window.location.search);
+      const p = params.get('bg') || params.get('video');
+      if (p) setBgVideo(p);
+    })();
+    document.addEventListener('paste', function(e){
+      var text = '';
+      if (e.clipboardData && e.clipboardData.getData) text = e.clipboardData.getData('text');
+      else if (window.clipboardData && window.clipboardData.getData) text = window.clipboardData.getData('Text');
+      if (text && /^https?:/i.test(text)) setBgVideo(text.trim());
+    });
+    document.addEventListener('dragover', function(e){ e.preventDefault(); });
+    document.addEventListener('drop', function(e){
+      e.preventDefault();
+      const files = e.dataTransfer && e.dataTransfer.files ? e.dataTransfer.files : [];
+      if (files.length && files[0].type && files[0].type.indexOf('video/') === 0) {
+        const url = URL.createObjectURL(files[0]);
+        setBgVideo(url);
+        bgVideo.addEventListener('loadeddata', function(){ URL.revokeObjectURL(url); }, { once: true });
+      }
+    });
+    
+    function enableSoundOnce() {
+      if (!bgVideo) return;
+      bgVideo.muted = false;
+      bgVideo.volume = 0.35;
+      bgVideo.play().catch(function(){});
+      window.removeEventListener('click', enableSoundOnce);
+      window.removeEventListener('touchstart', enableSoundOnce);
+    }
+    window.addEventListener('click', enableSoundOnce, { once: true });
+    window.addEventListener('touchstart', enableSoundOnce, { once: true });
+    
+  </script>
+</body>
+</html>
